@@ -20,8 +20,8 @@ Maintaining 134 repositories across 25 organizations.
 ### Libraries & SDKs
 
 - https://github.com/go-foundry
-- https://github.com/pgx-contrib
 - https://github.com/aws-contrib
+- https://github.com/pgx-contrib
 - https://github.com/sqlc-contrib
 - https://github.com/sqlx-contrib
 - https://github.com/ogen-contrib
@@ -39,6 +39,7 @@ Maintaining 134 repositories across 25 organizations.
 - https://github.com/direnv-contrib
 - https://github.com/gh-extensions
 - https://github.com/git-extensions
+- https://github.com/pi-contrib
 - https://github.com/claude-contrib
 - https://github.com/spec-kit-contrib
 - https://github.com/devcontainer-env
