@@ -36,11 +36,13 @@ Maintaining 134 repositories across 25 organizations.
 - https://github.com/nvim-contrib
 - https://github.com/tmux-contrib
 - https://github.com/nixos-contrib
+- https://github.com/winos-contrib
 - https://github.com/direnv-contrib
 - https://github.com/gh-extensions
 - https://github.com/git-extensions
 - https://github.com/pi-contrib
 - https://github.com/claude-contrib
+- https://github.com/antigravity-contrib
 - https://github.com/spec-kit-contrib
 - https://github.com/devcontainer-env
 
